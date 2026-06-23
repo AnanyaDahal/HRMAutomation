@@ -1,0 +1,7 @@
+{
+  "success": {
+    "username": "admin@example.com",
+    "password": "Admin@123",
+    "expectedPage": "/home"
+}
+}
