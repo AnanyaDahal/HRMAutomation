@@ -1,3 +1,3 @@
 export const config = {
-    BASE_URL: 'https://api-devhrm.innovatetech.io/',
+    BASE_URL: 'https://dev-hrm.innovatetech.io',
 }

@@ -3,5 +3,24 @@
     "username": "admin@example.com",
     "password": "Admin@123",
     "expectedPage": "/home"
-}
+},
+  "wrong password": {
+    "username": "admin@example.com",
+    "password": "Hello@123",
+    "expectedError": "Invalid Username or Password. Please try again."
+  },
+
+  "wrong email": {
+    "username": "admin222@example.com",
+    "password": "Admin@123",
+    "expectedError": "Invalid Username or Password. Please try again."
+  },
+  
+  "account lockout":{
+    "username": "sangam.karki+employee@innovatetech.co",
+    "password": "Temp@12345",
+    "iterationCount": 6,
+    "expectedError": "Your Account has been locked."
+  }
+
 }
